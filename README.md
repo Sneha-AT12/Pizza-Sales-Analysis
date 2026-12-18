@@ -38,7 +38,7 @@
 <p>
 Every restaurant collects thousands of orders, but the real value is in the patterns behind them.
 This project analyses a full year of pizza sales (<b>01-Jan-2015 to 31-Dec-2015</b>) and presents the results in two dashboards:
-one in <b>Microsoft Excel</b> and one in <b>Power BI</b>.
+one in <b>Microsoft Excel</b> and one in <b>Power BI</b>. The repository also includes the <b>raw CSV data</b>, the <b>analysis code</b> and the <b>SQL queries</b> used to produce the results.
 They show <b>total revenue</b>, <b>order trends by day, month and hour</b>, <b>sales by category and size</b>, and the <b>top and bottom selling pizzas</b>.
 </p>
 
@@ -66,6 +66,7 @@ This project turns raw order data into clear KPIs and visuals so that the busine
     <tr><td><b>🍽️ Sales by Category</b></td><td>Compares Classic, Supreme, Chicken and Veggie pizzas by share of sales and pizzas sold.</td></tr>
     <tr><td><b>📏 Sales by Size</b></td><td>Shows the share of sales for Regular, Medium, Large, X-Large and XX-Large pizzas.</td></tr>
     <tr><td><b>🏆 Best &amp; Worst Sellers</b></td><td>Lists the top 5 and bottom 5 pizzas by total pizzas sold.</td></tr>
+    <tr><td><b>🗄️ SQL Analysis</b></td><td>SQL queries that answer the main business questions directly from the CSV data.</td></tr>
     <tr><td><b>🎛️ Interactive Filters</b></td><td>Timeline slicer in Excel and date range and page navigation in Power BI.</td></tr>
   </tbody>
 </table>
@@ -79,6 +80,8 @@ This project turns raw order data into clear KPIs and visuals so that the busine
     <tr><th align="left">Tool</th><th align="left">Purpose</th></tr>
   </thead>
   <tbody>
+    <tr><td><b>🗄️ SQL</b></td><td>Querying the data and calculating KPIs, trends and best and worst sellers</td></tr>
+    <tr><td><b>🐍 Python</b></td><td>Data loading, cleaning and analysis (code file)</td></tr>
     <tr><td><b>📗 Microsoft Excel</b></td><td>Data cleaning, Pivot Tables, Pivot Charts, Slicers and Timeline filter</td></tr>
     <tr><td><b>📊 Power BI</b></td><td>Interactive dashboard with KPI cards, charts and page navigation</td></tr>
     <tr><td><b>🔀 Git &amp; GitHub</b></td><td>Version control and sharing the project</td></tr>
@@ -232,9 +235,16 @@ The <b>Brie Carre Pizza</b> sells far less than any other pizza.
 
 ```bash
 git clone https://github.com/Sneha-AT12/Pizza-Sales-Analysis.git
+cd Pizza-Sales-Analysis
 ```
 
 <ol start="2">
+  <li>Open the <b>CSV</b> file to see the raw data (one row per pizza ordered).</li>
+  <br>
+  <li>Run the <b>code file</b> to load, clean and analyse the data.</li>
+  <br>
+  <li>Open the <b>SQL file</b> in your SQL tool (for example MySQL Workbench or SQL Server) and run the queries one by one.</li>
+  <br>
   <li>Open the <b>Excel</b> file to explore the Pivot Tables and use the <b>Timeline slicer</b> to filter by month.</li>
   <br>
   <li>Open the <b>.pbix</b> file in <b>Power BI Desktop</b> (free to download) to explore the interactive report and switch between pages.</li>
@@ -244,11 +254,14 @@ git clone https://github.com/Sneha-AT12/Pizza-Sales-Analysis.git
 
 ```text
 📦 Pizza-Sales-Analysis
- ┣ 📂 images/                      # Screenshots used in this README
+ ┣ 📂 images/                       # Screenshots used in this README
  ┃ ┣ 📄 powerbi-dashboard.png
  ┃ ┗ 📄 excel-dashboard.png
- ┣ 📄 Pizza Sales Analysis.xlsx    # Excel dashboard
- ┣ 📄 Pizza Sales Report.pbix      # Power BI dashboard
+ ┣ 📄 pizza_sales.csv               # Raw dataset
+ ┣ 📄 pizza sales Analysis Project.ipynb       # Code file (data cleaning and analysis)
+ ┣ 📄 PIZZA SALES SQL QUERIES.docx       # SQL queries
+ ┣ 📄 Pizza Dashboard.xlsx     # Excel dashboard
+ ┣ 📄 Pizza Sales Dashboard.pbix       # Power BI dashboard
  ┗ 📄 README.md
 ```
 
