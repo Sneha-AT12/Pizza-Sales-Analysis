@@ -125,7 +125,7 @@ It covers the full year, from <b>01-01-2015 to 31-12-2015</b>.
 The Excel dashboard shows the same KPIs along with the hourly trend, the top 5 and bottom 5 sellers, and a <b>Timeline slicer</b> to filter by month.
 </p>
 <p align="center">
-  <img src="images/excel-dashboard.png" width="850" alt="Excel pizza sales dashboard">
+  <img src="https://github.com/Sneha-AT12/Pizza-Sales-Analysis/blob/main/Images/Screenshot%202026-12-18%20231123.png?raw=true" width="850" alt="Excel pizza sales dashboard">
 </p>
 <p align="center"><i>Excel dashboard with daily and hourly trends and best and worst sellers.</i></p>
 
