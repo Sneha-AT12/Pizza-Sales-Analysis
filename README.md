@@ -2,10 +2,12 @@
 
 <p align="center">
   <b>Revenue KPIs, busiest days and hours, category and size analysis, and best and worst sellers for a full year of pizza orders.</b><br>
-  A data analytics project built with Microsoft Excel and Power BI.
+  A data analytics project built with SQL, Python, Microsoft Excel and Power BI.
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/SQL-Queries-4479A1?logo=mysql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/Python-Jupyter%20Notebook-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Excel-Dashboard-217346?logo=microsoft-excel&logoColor=white" alt="Excel">
   <img src="https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/Data-2015-5B3A92" alt="Data 2015">
@@ -37,9 +39,14 @@
 
 <p>
 Every restaurant collects thousands of orders, but the real value is in the patterns behind them.
-This project analyses a full year of pizza sales (<b>01-Jan-2015 to 31-Dec-2015</b>) and presents the results in two dashboards:
-one in <b>Microsoft Excel</b> and one in <b>Power BI</b>. The repository also includes the <b>raw CSV data</b>, the <b>analysis code</b> and the <b>SQL queries</b> used to produce the results.
-They show <b>total revenue</b>, <b>order trends by day, month and hour</b>, <b>sales by category and size</b>, and the <b>top and bottom selling pizzas</b>.
+This project analyses a full year of pizza sales (<b>01-Jan-2015 to 31-Dec-2015</b>) using four tools:
+<b>SQL</b> for querying the data, <b>Python (Jupyter Notebook)</b> for data cleaning and analysis,
+<b>Microsoft Excel</b> for a pivot-based dashboard and <b>Power BI</b> for an interactive report.
+</p>
+
+<p>
+The results show <b>total revenue</b>, <b>order trends by day, month and hour</b>, <b>sales by category and size</b>, and the <b>top and bottom selling pizzas</b>.
+The repository contains the raw CSV data, the notebook, the SQL queries and both dashboards.
 </p>
 
 <br>
@@ -66,7 +73,8 @@ This project turns raw order data into clear KPIs and visuals so that the busine
     <tr><td><b>🍽️ Sales by Category</b></td><td>Compares Classic, Supreme, Chicken and Veggie pizzas by share of sales and pizzas sold.</td></tr>
     <tr><td><b>📏 Sales by Size</b></td><td>Shows the share of sales for Regular, Medium, Large, X-Large and XX-Large pizzas.</td></tr>
     <tr><td><b>🏆 Best &amp; Worst Sellers</b></td><td>Lists the top 5 and bottom 5 pizzas by total pizzas sold.</td></tr>
-    <tr><td><b>🗄️ SQL Analysis</b></td><td>SQL queries that answer the main business questions directly from the CSV data.</td></tr>
+    <tr><td><b>🗄️ SQL Analysis</b></td><td>SQL queries that answer the main business questions: KPIs, daily and monthly trends, category and size share, and best and worst sellers.</td></tr>
+    <tr><td><b>🐍 Python Analysis</b></td><td>Jupyter Notebook that loads the CSV, cleans the data and performs the analysis step by step.</td></tr>
     <tr><td><b>🎛️ Interactive Filters</b></td><td>Timeline slicer in Excel and date range and page navigation in Power BI.</td></tr>
   </tbody>
 </table>
@@ -80,8 +88,8 @@ This project turns raw order data into clear KPIs and visuals so that the busine
     <tr><th align="left">Tool</th><th align="left">Purpose</th></tr>
   </thead>
   <tbody>
-    <tr><td><b>🗄️ SQL</b></td><td>Querying the data and calculating KPIs, trends and best and worst sellers</td></tr>
-    <tr><td><b>🐍 Python</b></td><td>Data loading, cleaning and analysis (code file)</td></tr>
+    <tr><td><b>🗄️ SQL</b></td><td>Writing queries to calculate KPIs, order trends, sales by category and size, and best and worst sellers</td></tr>
+    <tr><td><b>🐍 Python (Jupyter Notebook)</b></td><td>Data loading, cleaning, exploration and analysis</td></tr>
     <tr><td><b>📗 Microsoft Excel</b></td><td>Data cleaning, Pivot Tables, Pivot Charts, Slicers and Timeline filter</td></tr>
     <tr><td><b>📊 Power BI</b></td><td>Interactive dashboard with KPI cards, charts and page navigation</td></tr>
     <tr><td><b>🔀 Git &amp; GitHub</b></td><td>Version control and sharing the project</td></tr>
@@ -92,7 +100,15 @@ This project turns raw order data into clear KPIs and visuals so that the busine
 
 <h1 id="results">📈 Results and Discussion</h1>
 
-<h2>1️⃣ Power BI Dashboard</h2>
+<h2>1️⃣ SQL and Python Analysis</h2>
+<p>
+The same business questions were answered in <b>SQL</b> (<code>PIZZA SALES SQL QUERIES.docx</code>) and in <b>Python</b> (<code>pizza sales Analysis Project.ipynb</code>).
+The results match the dashboards below, which shows that the numbers are consistent across all four tools.
+</p>
+
+<hr>
+
+<h2>2️⃣ Power BI Dashboard</h2>
 <p>
 The Power BI report has a <b>Home</b> page with KPI cards and charts, and a <b>Best / Worst Sellers</b> page.
 It covers the full year, from <b>01-01-2015 to 31-12-2015</b>.
@@ -104,7 +120,7 @@ It covers the full year, from <b>01-01-2015 to 31-12-2015</b>.
 
 <hr>
 
-<h2>2️⃣ Excel Dashboard</h2>
+<h2>3️⃣ Excel Dashboard</h2>
 <p>
 The Excel dashboard shows the same KPIs along with the hourly trend, the top 5 and bottom 5 sellers, and a <b>Timeline slicer</b> to filter by month.
 </p>
@@ -115,7 +131,7 @@ The Excel dashboard shows the same KPIs along with the hourly trend, the top 5 a
 
 <hr>
 
-<h2>3️⃣ Key Performance Indicators</h2>
+<h2>4️⃣ Key Performance Indicators</h2>
 
 <table align="center">
   <thead>
@@ -132,7 +148,7 @@ The Excel dashboard shows the same KPIs along with the hourly trend, the top 5 a
 
 <hr>
 
-<h2>4️⃣ Busiest Days and Times</h2>
+<h2>5️⃣ Busiest Days and Times</h2>
 <ul>
   <li><b>Friday</b> is the busiest day with <b>3,538 orders</b>, followed by Thursday (3,239) and Saturday (3,158). Sunday is the slowest (2,624).</li>
   <li>Orders peak at <b>lunch (12:00 to 13:00)</b> and in the <b>evening (5 PM to 8 PM)</b>. The busiest hour is <b>12 PM with 2,520 orders</b>.</li>
@@ -141,7 +157,7 @@ The Excel dashboard shows the same KPIs along with the hourly trend, the top 5 a
 
 <hr>
 
-<h2>5️⃣ Sales by Category and Size</h2>
+<h2>6️⃣ Sales by Category and Size</h2>
 
 <table align="center">
   <thead>
@@ -176,7 +192,7 @@ The <b>Classic</b> category and <b>Large</b> size contribute the most to sales.
 
 <hr>
 
-<h2>6️⃣ Best and Worst Sellers</h2>
+<h2>7️⃣ Best and Worst Sellers</h2>
 
 <table align="center">
   <thead>
@@ -202,7 +218,7 @@ The <b>Brie Carre Pizza</b> sells far less than any other pizza.
 <ol>
   <li><b>Single year of data:</b> the analysis covers only 2015, so long-term trends cannot be seen.</li>
   <br>
-  <li><b>Descriptive only:</b> the dashboards explain what happened, but do not predict future sales.</li>
+  <li><b>Descriptive only:</b> the analysis and dashboards explain what happened, but do not predict future sales.</li>
   <br>
   <li><b>No cost data:</b> revenue is analysed, but profit and ingredient costs are not.</li>
   <br>
@@ -239,29 +255,35 @@ cd Pizza-Sales-Analysis
 ```
 
 <ol start="2">
-  <li>Open the <b>CSV</b> file to see the raw data (one row per pizza ordered).</li>
+  <li>Open <code>pizza_sales.csv</code> to see the raw data (one row per pizza ordered).</li>
   <br>
-  <li>Run the <b>code file</b> to load, clean and analyse the data.</li>
+  <li>Open <code>pizza sales Analysis Project.ipynb</code> in <b>Jupyter Notebook</b> or <b>VS Code</b> and run the cells to clean and analyse the data. Install the libraries first:</li>
+</ol>
+
+```bash
+pip install pandas numpy matplotlib seaborn jupyter
+```
+
+<ol start="4">
+  <li>Open <code>PIZZA SALES SQL QUERIES.docx</code>, copy the queries into your SQL tool (for example MySQL Workbench or SQL Server) and run them one by one on the imported data.</li>
   <br>
-  <li>Open the <b>SQL file</b> in your SQL tool (for example MySQL Workbench or SQL Server) and run the queries one by one.</li>
+  <li>Open <code>Pizza Dashboard.xlsx</code> in <b>Excel</b> to explore the Pivot Tables and use the <b>Timeline slicer</b> to filter by month.</li>
   <br>
-  <li>Open the <b>Excel</b> file to explore the Pivot Tables and use the <b>Timeline slicer</b> to filter by month.</li>
-  <br>
-  <li>Open the <b>.pbix</b> file in <b>Power BI Desktop</b> (free to download) to explore the interactive report and switch between pages.</li>
+  <li>Open <code>Pizza Sales Dashboard.pbix</code> in <b>Power BI Desktop</b> (free to download) to explore the interactive report and switch between pages.</li>
 </ol>
 
 <h3>📁 Project Structure</h3>
 
 ```text
 📦 Pizza-Sales-Analysis
- ┣ 📂 images/                       # Screenshots used in this README
+ ┣ 📂 images/                                   # Screenshots used in this README
  ┃ ┣ 📄 powerbi-dashboard.png
  ┃ ┗ 📄 excel-dashboard.png
- ┣ 📄 pizza_sales.csv               # Raw dataset
- ┣ 📄 pizza sales Analysis Project.ipynb       # Code file (data cleaning and analysis)
- ┣ 📄 PIZZA SALES SQL QUERIES.docx       # SQL queries
- ┣ 📄 Pizza Dashboard.xlsx     # Excel dashboard
- ┣ 📄 Pizza Sales Dashboard.pbix       # Power BI dashboard
+ ┣ 📄 pizza_sales.csv                           # Raw dataset
+ ┣ 📄 pizza sales Analysis Project.ipynb        # Python notebook (data cleaning and analysis)
+ ┣ 📄 PIZZA SALES SQL QUERIES.docx              # SQL queries
+ ┣ 📄 Pizza Dashboard.xlsx                      # Excel dashboard
+ ┣ 📄 Pizza Sales Dashboard.pbix                # Power BI dashboard
  ┗ 📄 README.md
 ```
 
@@ -270,8 +292,8 @@ cd Pizza-Sales-Analysis
 <h1 id="acknowledgements">🙏 Acknowledgements</h1>
 
 <p>
-This project was developed by <b>Sneha</b> as a data analytics project using Microsoft Excel and Power BI.
-Thanks to the Excel and Power BI communities for the learning resources.
+This project was developed by <b>Sneha</b> as a data analytics project using SQL, Python, Microsoft Excel and Power BI.
+Thanks to the open-source and data analytics communities for the learning resources.
 </p>
 
 <br>
