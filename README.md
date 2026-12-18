@@ -114,7 +114,7 @@ The Power BI report has a <b>Home</b> page with KPI cards and charts, and a <b>B
 It covers the full year, from <b>01-01-2015 to 31-12-2015</b>.
 </p>
 <p align="center">
-  <img src="images/powerbi-dashboard.png" width="850" alt="Power BI pizza sales dashboard">
+  <img src="https://github.com/Sneha-AT12/Pizza-Sales-Analysis/blob/main/Images/Screenshot%202026-12-18%20231349.png?raw=true" width="850" alt="Power BI pizza sales dashboard">
 </p>
 <p align="center"><i>Power BI dashboard with KPIs, order trends, and sales by category and size.</i></p>
 
